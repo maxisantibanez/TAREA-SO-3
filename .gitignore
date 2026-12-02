@@ -1,0 +1,9 @@
+# ejecutables generados por la compilacion
+simulador
+test_disco
+
+# archivos locales
+*.o
+*.exe
+*.pdf
+.DS_Store
